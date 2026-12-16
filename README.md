@@ -7,18 +7,18 @@
 
 |  RSSHUB   | STATUS  | UPDATED  | ERROR  | TWITTER |  
 |  ----  | ----  | ----  | ----  | ---- |  
-| https://rss.injahow.cn/ | UP | 2026-12-15 11:46:12 | None ||  
-| https://rsshub.rssforever.com/ | UP | 2026-12-15 11:46:18 | None ||  
-| https://hub.slarker.me/ | UP | 2026-12-15 11:46:19 | None ||  
-| https://rsshub.rssforever.com | UP | 2026-12-15 11:46:30 | None ||  
-| https://rsshub.liumingye.cn | DOWN | 2026-12-15 11:46:30 | 2026-12-15 11:46:30 |  
-| https://hub.slarker.me | UP | 2026-12-15 11:46:31 | None ||  
-| https://rsshub.pseudoyu.com | DOWN | 2026-12-15 11:46:31 | 2026-12-15 11:46:31 |  
-| https://rsshub.top | UP | 2026-12-15 11:46:31 | None ||  
-| https://rsshub.ktachibana.party | UP | 2026-12-15 11:46:32 | None ||  
-| https://rss.owo.nz | DOWN | 2026-12-15 11:46:33 | 2026-12-15 11:46:33 |  
-| https://rss.peachyjoy.top | UP | 2026-12-15 11:46:33 | None ||  
-| https://rss.injahow.cn | UP | 2026-12-15 11:46:33 | None ||  
+| https://rss.injahow.cn/ | UP | 2026-12-16 07:14:37 | None ||  
+| https://rsshub.rssforever.com/ | UP | 2026-12-16 07:14:40 | None ||  
+| https://hub.slarker.me/ | UP | 2026-12-16 07:14:41 | None ||  
+| https://rsshub.rssforever.com | UP | 2026-12-16 07:14:52 | None ||  
+| https://rsshub.liumingye.cn | DOWN | 2026-12-16 07:14:53 | 2026-12-16 07:14:53 |  
+| https://hub.slarker.me | UP | 2026-12-16 07:14:53 | None ||  
+| https://rsshub.pseudoyu.com | DOWN | 2026-12-16 07:14:53 | 2026-12-16 07:14:53 |  
+| https://rsshub.top | UP | 2026-12-16 07:14:53 | None ||  
+| https://rsshub.ktachibana.party | UP | 2026-12-16 07:14:54 | None ||  
+| https://rss.owo.nz | DOWN | 2026-12-16 07:14:55 | 2026-12-16 07:14:55 |  
+| https://rss.peachyjoy.top | UP | 2026-12-16 07:14:55 | None ||  
+| https://rss.injahow.cn | UP | 2026-12-16 07:14:56 | None ||  
   
 
-updated_at: 2026-12-15 11:46:35  
+updated_at: 2026-12-16 07:14:58  
